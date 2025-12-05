@@ -1,0 +1,6 @@
+  2025-01-26 10:15:23 INFO Starting application
+  2025-01-26 10:15:24 INFO Loading configuration
+  2025-01-26 10:15:25 WARN Configuration file not found, using defaults
+  2025-01-26 10:15:30 ERROR Failed to connect to database
+  2025-01-26 10:15:31 INFO Retrying connection
+  2025-01-26 10:15:35 ERROR Connection timeout
